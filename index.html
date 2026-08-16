@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMIT FORM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <a href="#" class="logo">
+                <img src="images/transparent_logo.png" alt="SMIT Logo">
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="home">Home</a></li>
+                <li><a href="about">About</a></li>
+
+                <li class="dropdown">
+                    <a href="#">
+                        Courses
+                        <span class="arrow"><i class="fa-solid fa-chevron-down"></i></span>
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Graphic Designing</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                        <li><a href="#">Python Programming</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Campuses</a></li>
+                <li><a href="#">Check Result</a></li>
+            </ul>
+            <a href="#" class="enroll-btn" onclick="openTab(event, 'registration-form')">
+                Enroll Now
+                <span class="enroll"><i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </span>
+            </a>
+
+
+
+
+        </div>
+
+    </nav>
+
+
+
+    <section class="registration-section">
+
+        <div class="registration-enroll">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span><i class="fa-solid fa-chevron-right"></i></span>
+            <strong class="font">Enroll Now</strong><br><br>
+        </div>
+        <h1 class="font-1">Registration Form</h1><br>
+        <p class="font-2">
+            Start your journey towards excellence. Fill out the form to apply for our courses
+        </p>
+
+    </section>
+
+    <div class="tabs-container">
+        <button class="tab-btn" onclick="openTab(event, 'registration-form')"> <i class="fa-regular fa-clipboard"></i>
+            Registration Form </button>
+        <button class="tab-btn" onclick="openTab(event, 'download-id')"> <i class="fa-regular fa-id-card"></i> Download
+            ID Card </button>
+        <button class="tab-btn" onclick="openTab(event, 'test-status')"> <i class="fa-solid fa-square-check"></i> Entry
+            Test Status </button>
+        <button class="tab-btn" onclick="openTab(event, 'result')"> <i class="fa-regular fa-file-lines"></i> Result
+        </button>
+
+        <div class="forms-container">
+
+            <!-- Registration Form Section -->
+            <div id="registration-form" class="tab-content">
+                <!-- <div id="registration-form" class="tab-content active-form"> -->
+                <form class="smit-form-grid">
+                    <!-- Form Title with Icon -->
+                    <div class="form-title-wrapper">
+                        <i class="fa-solid fa-location-dot title-icon"></i>
+                        <h2 class="form-main-title">Location & Course Details</h2>
+                    </div><br>
+
+                    <!-- Form Grid Grid Layout -->
+                    <!-- <form class="smit-form-grid"> -->
+
+                    <!-- 1. Select Country -->
+                    <div class="form-group">
+                        <label class="form-label">Select Country<span class="required">*</span></label>
+                        <div class="select-wrapper">
+                            <select class="form-select" required>
+                                <option value="" disabled selected hidden>Select country</option>
+                                <option value="pakistan">Pakistan</option>
+                                <option value="Turkey">Turkey</option>
+                                <option value="Yamen">Yamen</option>
+
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- 2. Select Class Preference -->
+                    <div class="form-group">
+                        <label class="form-label">Select class preference<span class="required">*</span></label>
+                        <div class="select-wrapper">
+                            <select class="form-select" required>
+                                <option value="" disabled selected hidden>Select class preference</option>
+                                <option value="on-campus">On Campus</option>
+                                <option value="online">Online</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- 3. Select Gender -->
+                    <div class="form-group">
+                        <label class="form-label">Select Gender<span class="required">*</span></label>
+                        <div class="select-wrapper">
+                            <select class="form-select" required>
+                                <option value="" disabled selected hidden>Select gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- 4. Select City -->
+                    <div class="form-group">
+                        <label class="form-label">Select City<span class="required">*</span></label>
+                        <div class="select-wrapper">
+                            <select class="form-select" required>
+                                <option value="" disabled selected hidden>Select country first</option>
+                                <option value="karachi">Karachi</option>
+                                <option value="lahore">Lahore</option>
+                                <option value="islamabad">Islamabad</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- 5. Select Course -->
+                    <div class="form-group">
+                        <label class="form-label">Select Course<span class="required">*</span></label>
+                        <div class="select-wrapper">
+                            <select class="form-select" required>
+                                <option value="" disabled selected hidden>No course available</option>
+                                <option value="wma">Web & Mobile App Development</option>
+                                <option value="ai">Artificial Intelligence</option>
+                                <option value="cc">Cloud Computing</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- 6. Select Campus -->
+                    <div class="form-group">
+                        <label class="form-label">Select Campus</label>
+                        <div class="select-wrapper">
+                            <select class="form-select">
+                                <option value="" disabled selected hidden>Select course first</option>
+                                <option value="gulshan">Gulshan Campus</option>
+                                <option value="jauhar">Johar Campus</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- </form>
+                    </div> -->
+                    <!-- <div id="personal-info-form" class="tab-content active-form"> -->
+                    <!-- <form id="smitPersonalInfoForm" class="smit-form-grid"></form> -->
+                    <div class="form-title-wrapper">
+                        <i class="fa-regular fa-user title-icon"></i>
+                        <h2 class="form-main-title">Personal Information</h2>
+                    </div><br>
+
+                    <!-- Form Layout -->
+                    <!-- <form id="smitPersonalInfoForm" class="smit-form-grid"> -->
+
+
+                    <!-- Full Name -->
+                    <div class="form-group">
+                        <label class="form-label">Full Name<span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-user input-icon"></i>
+                            <input type="text" id="fullName" class="form-input" placeholder="Enter your full name"
+                                required>
+                        </div>
+                    </div>
+
+                    <!-- Father Name -->
+                    <div class="form-group">
+                        <label class="form-label">Father Name<span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-user input-icon"></i>
+                            <input type="text" id="fatherName" class="form-input" placeholder="Enter father's name"
+                                required>
+                        </div>
+                    </div>
+
+                    <!-- Date of Birth -->
+                    <div class="form-group">
+                        <label class="form-label">Date of Birth<span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-calendar input-icon"></i>
+                            <input type="date" id="dob" class="form-input" required>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label class="form-label">Email<span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-envelope input-icon"></i>
+                            <input type="email" id="email" class="form-input" placeholder="your.email@example.com"
+                                required>
+                        </div>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="form-group">
+                        <label class="form-label">Phone<span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-phone input-icon"></i>
+                            <input type="tel" id="phone" class="form-input" placeholder="03XXXXXXXXX" maxlength="11"
+                                required>
+                        </div>
+                    </div>
+
+                    <!-- Father's Phone -->
+                    <div class="form-group">
+                        <label class="form-label">Father's Phone<span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-phone input-icon"></i>
+                            <input type="tel" id="fatherPhone" class="form-input" placeholder="03XXXXXXXXX"
+                                maxlength="11" required>
+                        </div>
+                    </div>
+
+                    <!-- CNIC -->
+                    <div class="form-group">
+                        <label class="form-label">CNIC<span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-id-card input-icon"></i>
+                            <input type="text" id="cnic" class="form-input" placeholder="13 digits without dashes"
+                                maxlength="13" required>
+                        </div>
+                    </div>
+
+                    <!-- Father's CNIC -->
+                    <div class="form-group">
+                        <label class="form-label">Father's CNIC<span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-id-card input-icon"></i>
+                            <input type="text" id="fatherCnic" class="form-input" placeholder="13 digits without dashes"
+                                maxlength="13" required>
+                        </div>
+                    </div>
+
+                    <!-- Address (Full Width Row) -->
+                    <div class="form-group full-width">
+                        <label class="form-label">Address<span class="required">*</span> <span id="charCount"
+                                class="char-limit">(0/220 characters)</span></label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-location-dot input-icon"></i>
+                            <input type="text" id="address" class="form-input" placeholder="Enter your full address"
+                                maxlength="220" required>
+                            <div class="form-section">
+                                <!-- Section Title -->
+                                <div class="section-title">
+                                    <i class="fa-solid fa-graduation-cap"></i> Education & Technical Details
+                                </div>
+
+                                <!-- Row 1: Dropdowns -->
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label>Computer Proficiency <span class="required">*</span></label>
+                                        <div class="select-wrapper">
+                                            <select required>
+                                                <option value="" disabled selected>Select your computer proficiency
+                                                </option>
+                                                <option value="beginner">Beginner (Basic Typing/Browsing)</option>
+                                                <option value="intermediate">Intermediate (MS Office/Basic OS)</option>
+                                                <option value="advanced">Advanced (Programming/Networking)</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Last Qualification <span class="required">*</span></label>
+                                        <div class="select-wrapper">
+                                            <select required>
+                                                <option value="" disabled selected>Last qualification</option>
+                                                <option value="matric">Matric / O-Level</option>
+                                                <option value="inter">Intermediate / A-Level</option>
+                                                <option value="bachelors">Bachelors</option>
+                                                <option value="masters">Masters</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Row 2: Full Width Dropdown -->
+                                <div class="form-group full-width">
+                                    <label>Where did you hear about us? <span class="required">*</span></label>
+                                    <div class="select-wrapper">
+                                        <select required>
+                                            <option value="" disabled selected>Where did you hear about us?</option>
+                                            <option value="facebook">Facebook</option>
+                                            <option value="instagram">Instagram</option>
+                                            <option value="friend">Friend / Relative</option>
+                                            <option value="youtube">YouTube</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <!-- Row 3: Radio Buttons -->
+                                <div class="form-group radio-group-container">
+                                    <label>Do you have a Laptop? <span class="required">*</span></label>
+                                    <div class="radio-options">
+                                        <label class="radio-label">
+                                            <input type="radio" name="laptop" value="yes" required>
+                                            <span class="custom-radio"></span> Yes
+                                        </label>
+                                        <label class="radio-label">
+                                            <input type="radio" name="laptop" value="no" required>
+                                            <span class="custom-radio"></span> No
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Row 4: File Uploader Box -->
+                                <div class="form-group full-width">
+                                    <div class="section-title sub-title">
+                                        <i class="fa-solid fa-upload"></i> Upload Picture
+                                    </div>
+
+                                    <div class="upload-zone" id="dropZone">
+                                        <!-- Hidden Input Field -->
+                                        <input type="file" id="fileInput" accept="image/*"
+                                            onchange="handleFileSelect(this)" hidden>
+
+                                        <div class="upload-icon-box">
+                                            <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                                        </div>
+
+                                        <p id="uploadText">Drag & drop your picture here or click below</p>
+
+                                        <!-- Sirf Is Button Par Click Lagaya Hai -->
+                                        <button type="button" class="btn-upload" onclick="triggerFileInput()">+ Upload
+                                            Picture</button>
+
+
+
+                                        <div class="upload-instructions">
+                                            <ul>
+                                                <li>With white or blue background</li>
+                                                <li>File size must be less than 1MB</li>
+                                                <li>File type: jpg, jpeg, png</li>
+                                                <li>Upload your recent passport size picture</li>
+                                                <li>Your Face should be clearly visible without any Glasses</li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="terms-section">
+                                <!-- Section Title -->
+                                <div class="section-title">
+                                    <i class="fa-regular fa-circle-check"></i> Terms and Conditions
+                                </div>
+
+                                <!-- Checkboxes Container Card -->
+                                <div class="terms-card">
+                                    <!-- Condition 1 -->
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="terms_declaration" class="required-term" required>
+                                        <p>I hereby solemnly declare that all information provided in this application
+                                            is
+                                            true and accurate to the best of my knowledge. Furthermore, I agree to abide
+                                            by
+                                            all current and future rules, regulations, and policies established by SMIT.
+                                        </p>
+                                    </label>
+
+                                    <!-- Condition 2 -->
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="terms_conduct" class="required-term" required>
+                                        <p>I accept the responsibility to maintain good conduct throughout the program
+                                            and
+                                            commit to focusing solely on learning. I will not engage in any political,
+                                            unethical, or unrelated activities during my enrollment. Any violation may
+                                            result in immediate cancellation of my admission.</p>
+                                    </label>
+
+                                    <!-- Condition 3 -->
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="terms_project" class="required-term" required>
+                                        <p>Upon completion of the course, I agree to successfully complete any project
+                                            assigned by SMIT as part of the program requirements.</p>
+                                    </label>
+
+                                    <!-- Condition 4 -->
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="terms_dress" class="required-term" required>
+                                        <p>Female students are required to wear an abaya or hijab while attending
+                                            classes.
+                                        </p>
+                                    </label>
+
+                                    <!-- Divider Line -->
+                                    <div class="card-divider"></div>
+
+                                    <!-- Policy Footer -->
+                                    <p class="policy-text">
+                                        By submitting this form, you agree to our <a href="#">Privacy Policy</a> and <a
+                                            href="#">Terms of Service</a>.
+                                    </p>
+                                </div>
+
+                                <!-- Important Notice Alert Box -->
+                                <div class="notice-box">
+                                    <div class="notice-icon">
+                                        <i class="fa-solid fa-circle-info"></i>
+                                    </div>
+                                    <div class="notice-content">
+                                        <strong>Important Notice:</strong>
+                                        <p>Please ensure all information provided is accurate. Incomplete or false
+                                            information may result in rejection of your application.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Real-looking Google reCAPTCHA Verification Widget Box -->
+                                <div class="recaptcha-box" onclick="toggleCaptchaCheckbox()">
+                                    <div class="recaptcha-left">
+                                        <div class="captcha-checkbox-container">
+                                            <input type="checkbox" id="captchaCheck" disabled>
+                                            <span class="captcha-custom-check" id="captchaStatus"></span>
+                                        </div>
+                                        <span class="captcha-text">I'm not a robot</span>
+                                    </div>
+                                    <div class="recaptcha-right">
+                                        <img src="images/recapcha.png" alt="reCAPTCHA" width="32">
+                                        <span class="recaptcha-brand">reCAPTCHA</span>
+                                        <div class="recaptcha-links">
+                                            <a href="#">Privacy</a> - <a href="#">Terms</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+                                <!-- Submit Button Box -->
+                                <div class="form-group full-width btn-container">
+                                    <button type="submit" class="submit-btn">Submit Registration</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Download ID Card Section -->
+            <div id="download-id" class="tab-content">
+                <h3>Download ID Card</h3>
+                <p>Yahan card download karne ka option aayega.
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                    Nisi, in ipsum qui voluptatem repellendus ratione provident et nostrum quaerat. Deserunt est 
+                    corporis et id, sit ab voluptatum sunt laboriosam recusandae?Lorem ipsum dolor sit
+                     amet consectetur adipisicing elit. Quisquam corrupti inventore alias debitis vel, veniam quia necessitatibus, culpa nobis, quas ea nemo impedit quidem i
+                    llo in blanditiis voluptas recusandae tempore!
+                </p>
+            </div>
+
+            <!-- Entry Test Status Section -->
+            <div id="test-status" class="tab-content">
+                <h3>Entry Test Status</h3>
+                <p>Yahan test status dikhayi dega.
+                     Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                    Nisi, in ipsum qui voluptatem repellendus ratione provident et nostrum quaerat. Deserunt est 
+                    corporis et id, sit ab voluptatum sunt laboriosam recusandae?Lorem ipsum dolor sit
+                     amet consectetur adipisicing elit. Quisquam corrupti inventore alias debitis vel, veniam quia necessitatibus, culpa nobis, quas ea nemo impedit quidem i
+                    llo in blanditiis voluptas recusandae tempore!
+                </p>
+            </div>
+
+            <!-- Result Section -->
+            <div id="result" class="tab-content">
+                <h3>Result</h3>
+                <p>Yahan result check karne ka section aayega.
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laudantium nulla ad,
+                     aliquid mollitia totam inventore provident dolorem libero ipsam ea molestiae,
+                     doloribus placeat repellendus rerum sequi. Similique corrupti dolore totam.
+                </p>
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+
+            <!-- Column 1: Info & Brand Details -->
+            <div class="footer-col brand-col">
+                <div class="footer-brand">
+                    <span class="txt-green">SMIT</span><span class="txt-blue">Saylani</span>
+                </div>
+                <p class="brand-text">Empowering Pakistan's youth with world-class IT education and training programs to
+                    build a brighter digital future.</p>
+
+                <div class="contact-details">
+                    <p><i class="fa-solid fa-location-dot"></i> A-25, Bahadurabad Chowrangi, Karachi, Pakistan</p>
+                    <p><i class="fa-solid fa-phone"></i> +92 21 111 729 526</p>
+                    <p><i class="fa-solid fa-envelope"></i> saylanimass@gmail.com</p>
+                </div>
+
+                <!-- Social Media Icons Row -->
+                <div class="social-medias">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+
+                <!-- Play Store Link Box -->
+                <div class="store-badge">
+                    <a href="#">
+                        <img src="images/transparent_logo.png" alt="Google Play" width="135">
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3 class="col-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Chat Us</a></li>
+                    <li><a href="#">Enroll Now</a></li>
+                    <li><a href="#">Download ID Card</a></li>
+                    <li><a href="#">Entry Test Status</a></li>
+                    <li><a href="#">Check Results</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Our Courses -->
+            <div class="footer-col">
+                <h3 class="col-title">Our Courses</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">Agentic AI</a></li>
+                    <li><a href="#">AI & Data Science</a></li>
+                    <li><a href="#">Graphic Design</a></li>
+                    <li><a href="#">3D Animation</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Resources -->
+            <div class="footer-col">
+                <h3 class="col-title">Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Courses</a></li>
+                    <li><a href="#">Campuses</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Sub Footer Bottom Base Bar Strip -->
+        <div class="sub-footer">
+            <div class="sub-footer-wrap">
+                <p class="copyright-txt">&copy; 2013 - 2026 <strong>Saylani Mass IT Training</strong>. All rights
+                    reserved.</p>
+                <div class="sub-footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="java.js"></script>
+
+</body>
+
+</html>
